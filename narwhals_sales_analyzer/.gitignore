@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+venv/
+myenv/
+.vscode/
+.DS_Store
+*.db
+*.sqlite
+*.csv
+*.parquet
+.env
